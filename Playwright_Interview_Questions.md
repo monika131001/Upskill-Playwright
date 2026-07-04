@@ -1,5 +1,4 @@
 # Playwright Automation – Interview Questions
-
 ---
 
 ## 1. Basics & Core Concepts
